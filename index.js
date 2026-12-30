@@ -6,16 +6,16 @@
   const assetManager = vendetta.metro.findByProps("getAssetIds");
 
   const defaults = {
-    name: "The Red Night",
+    name: "!   —͟͞͞𝑬𝑹𝑬𝓝⁰⁰²⁹⁖℘",
     details: "The Red Night",
     state: "",
     url: "https://twitch.tv/discord",
     appId: "1054951789318909972",
-    largeImage: "https://cdn.discordapp.com/attachments/1489530396457828364/1587794075577225337/Red_Night_600x600_animated.gif?ex=6b363bf7&is=6b34ea77&hm=f2f8ad73514f5695091e58cd1173a71777e6dabfe3c09a91eb8afd9bc00f43b8&",
+    largeImage: "https://i.ibb.co/Tx29jffz/file-00000000352c820e9c54403046d3e431.png",
     largeText: "",
     smallImage: "",
     smallText: "",
-    timeEnabled: false,
+    timeEnabled: true,
     start: 0,
     label1: "Discord",
     link1: "https://discord.gg/RfgPK6XcK7",
