@@ -3,5 +3,5 @@
   "description": "Streaming status with a stream URL",
   "authors": [{ "name": "me" }],
   "main": "index.js",
-  "hash": "1"
+  "hash": "2"
 }
